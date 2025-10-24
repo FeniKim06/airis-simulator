@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A.I.R.I.S — Simulasi Kecerdasan Buatan</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Layar Intro -->
+   <!-- Layar Booting Awal -->
+  <div id="boot-screen" class="boot-screen">
+     <div id="boot-text" class="boot-text"></div>
+  </div>
+
+  <div id="intro" class="intro-screen">
+    <h1>🧠 Sistem A.I.R.I.S Diaktifkan</h1>
+    <p>
+      Selamat datang, Agen.<br>
+      Uji kecerdasan taktis dan moral akan dimulai dalam waktu singkat.<br>
+      Fokus. Setiap keputusan menentukan masa depanmu.
+    </p>
+    <button id="start-btn" class="start-btn">Mulai Simulasi</button>
+  </div>
+
+  <!-- Kontainer Kuis -->
+  <div id="quiz-container" class="hidden">
+    <div class="quiz-box">
+      <h2 id="question"></h2>
+      <div id="options" class="options"></div>
+      <button id="next-btn" class="next-btn hidden">Lanjut ➜</button>
+    </div>
+    <div id="result" class="result hidden"></div>
+  </div>
+  <!-- Leaderboard -->
+  <div id="leaderboard-container" class="hidden">
+    <h2>🏆 Leaderboard Agen A.I.R.I.S</h2>
+    <ol id="leaderboard-list"></ol>
+    <button id="back-home-btn">Kembali ke Beranda</button>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
